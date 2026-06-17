@@ -31,8 +31,8 @@ def render(api_key: str, model_name: str):
                         fetched = soup.get_text(separator="\n", strip=True)[:8000]
                         st.session_state["analyzer_fetched"] = fetched
                         st.success(f"取得完了（{len(fetched)}文字）")
-                except Exception as e:
-                    st.error(f"取得に失敗しました: {e}")
+                except Exception:
+                    st.error("ページの取得に失敗しました。URLを確認してから再試行してください。")
             else:
                 st.warning("URLを入力してください。")
 
@@ -58,7 +58,7 @@ def render(api_key: str, model_name: str):
 以下の記事を分析し、指定された項目について詳細なフィードバックを提供してください。
 
 ## 分析対象記事
-{article_text[:6000]}
+<user_input>{article_text[:6000]}</user_input>
 
 ## 分析項目
 {chr(10).join(f"- {item}" for item in analysis_type)}

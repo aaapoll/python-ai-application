@@ -35,11 +35,11 @@ def render(api_key: str, model_name: str):
             prompt = f"""あなたはSEOの専門家です。以下の情報をもとに、SEO対策に必要な要素を提案してください。
 
 ## 記事情報
-- テーマ: {topic}
-{f"- ターゲット読者: {target}" if target else ""}
+- テーマ: <user_input>{topic}</user_input>
+{f"- ターゲット読者: <user_input>{target}</user_input>" if target else ""}
 - 対象地域: {region}
 - 記事の目的: {purpose}
-{f"- 記事の概要/本文（抜粋）: {article[:2000]}" if article else ""}
+{f"- 記事の概要/本文（抜粋）: <user_input>{article[:2000]}</user_input>" if article else ""}
 
 ## 提案してほしい項目
 {chr(10).join(f"- {item}" for item in items)}

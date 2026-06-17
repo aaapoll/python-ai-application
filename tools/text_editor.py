@@ -52,10 +52,10 @@ def render(api_key: str, model_name: str):
 
 ## 編集指示
 {mode_instructions[edit_mode]}
-{f"追加指示: {custom}" if custom else ""}
+{f"追加指示: <user_input>{custom}</user_input>" if custom else ""}
 
 ## 元の文章
-{text}
+<user_input>{text}</user_input>
 
 ## 出力形式
 まず「## 編集後の文章」として編集済みの文章を出力してください。{diff_instruction}"""

@@ -31,7 +31,7 @@ def _show_api_error(e: Exception):
             "サイドバーで別のモデルを選択してください。"
         )
     else:
-        st.error(f"**APIエラー:** {e}")
+        st.error("**予期しないエラーが発生しました。** しばらく待ってから再試行してください。")
 
 
 def run_stream(prompt: str, api_key: str, model_name: str, spinner_text: str = "生成中...") -> str:

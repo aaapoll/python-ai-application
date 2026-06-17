@@ -47,8 +47,8 @@ def render(api_key: str, model_name: str):
             prompt = f"""あなたはSNSマーケティングの専門家です。以下のコンテンツをもとに、各SNSに最適化された投稿文を生成してください。
 
 ## 元のコンテンツ
-{source_text[:4000]}
-{f"記事URL: {url}" if url else ""}
+<user_input>{source_text[:4000]}</user_input>
+{f"記事URL: <user_input>{url}</user_input>" if url else ""}
 
 ## 投稿条件
 - 目的: {purpose}

@@ -43,7 +43,7 @@ def render(api_key: str, model_name: str):
 - {lang_map[lang]}
 
 ## 対象文章
-{text[:8000]}
+<user_input>{text[:8000]}</user_input>
 
 要約を出力してください："""
 

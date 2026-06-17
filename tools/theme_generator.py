@@ -24,9 +24,9 @@ def render(api_key: str, model_name: str):
         else:
             prompt = f"""あなたはブログコンテンツの専門家です。以下の条件でブログ記事のテーマを{count}個提案してください。
 
-ジャンル: {genre}
-{f"キーワード: {keyword}" if keyword else ""}
-{f"ターゲット読者: {target}" if target else ""}
+ジャンル: <user_input>{genre}</user_input>
+{f"キーワード: <user_input>{keyword}</user_input>" if keyword else ""}
+{f"ターゲット読者: <user_input>{target}</user_input>" if target else ""}
 トーン: {tone}
 
 各テーマについて以下の形式で出力してください：

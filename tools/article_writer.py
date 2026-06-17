@@ -29,13 +29,13 @@ def render(api_key: str, model_name: str):
             prompt = f"""あなたはプロのブログライターです。以下の条件でブログ記事を執筆してください。
 
 ## 記事情報
-- タイトル・テーマ: {title}
-{f"- キーワード: {keywords}" if keywords else ""}
-{f"- ターゲット読者: {target}" if target else ""}
+- タイトル・テーマ: <user_input>{title}</user_input>
+{f"- キーワード: <user_input>{keywords}</user_input>" if keywords else ""}
+{f"- ターゲット読者: <user_input>{target}</user_input>" if target else ""}
 - 文字数の目安: {length}
 - 文体: {tone}
 - 構成スタイル: {structure}
-{f"- 追加指示: {extra}" if extra else ""}
+{f"- 追加指示: <user_input>{extra}</user_input>" if extra else ""}
 
 ## 出力形式
 - H2・H3見出しを使って構成する
