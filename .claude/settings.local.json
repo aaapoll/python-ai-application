@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(npm install *)",
+      "PowerShell(cd \"C:\\\\Users\\\\ayu2\\\\Desktop\\\\claude code tutrial\\\\python-ai-apprication\"; Start-Process powershell -ArgumentList \"-NoExit\", \"-Command\", \"streamlit run app.py\")",
+      "PowerShell(cd \"C:\\\\Users\\\\ayu2\\\\Desktop\\\\claude code tutrial\\\\python-ai-apprication\"; Start-Process powershell -ArgumentList \"-NoExit\", \"-Command\", \"cd 'C:\\\\Users\\\\ayu2\\\\Desktop\\\\claude code tutrial\\\\python-ai-apprication'; streamlit run app.py\")",
+      "PowerShell(npx skills add https://github.com/vercel-labs/skills --skill find-skills)",
+      "PowerShell(git init *)",
+      "PowerShell(git *)"
+    ]
+  }
+}
