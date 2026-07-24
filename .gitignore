@@ -9,3 +9,8 @@ dist/
 build/
 .DS_Store
 .claude/settings.local.json
+
+# Threads自動投稿ツールのセッション・キューデータ（機密情報を含むためコミットしない）
+data/threads_state.json
+data/threads_posts.json
+data/threads_last_error.png
