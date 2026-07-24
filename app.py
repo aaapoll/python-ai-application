@@ -10,6 +10,7 @@ from tools import (
     seo_assistant,
     text_editor,
     social_media,
+    rakuten_room,
 )
 
 st.set_page_config(
@@ -31,6 +32,7 @@ tabs = st.tabs([
     "🔑 SEO",
     "✏️ 文章編集",
     "📱 SNS投稿",
+    "🛍️ 楽天ROOM",
 ])
 
 with tabs[0]:
@@ -47,3 +49,5 @@ with tabs[5]:
     text_editor.render(api_key, model_name)
 with tabs[6]:
     social_media.render(api_key, model_name)
+with tabs[7]:
+    rakuten_room.render(api_key, model_name)
