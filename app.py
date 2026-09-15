@@ -10,6 +10,9 @@ from tools import (
     seo_assistant,
     text_editor,
     social_media,
+    shareholder_benefits,
+    dividend_search,
+    buy_sell_judgment,
 )
 
 st.set_page_config(
@@ -31,6 +34,9 @@ tabs = st.tabs([
     "🔑 SEO",
     "✏️ 文章編集",
     "📱 SNS投稿",
+    "🎁 株主優待",
+    "💰 高配当株サーチ",
+    "📈 買い時売り時判定",
 ])
 
 with tabs[0]:
@@ -47,3 +53,9 @@ with tabs[5]:
     text_editor.render(api_key, model_name)
 with tabs[6]:
     social_media.render(api_key, model_name)
+with tabs[7]:
+    shareholder_benefits.render(api_key, model_name)
+with tabs[8]:
+    dividend_search.render(api_key, model_name)
+with tabs[9]:
+    buy_sell_judgment.render(api_key, model_name)
